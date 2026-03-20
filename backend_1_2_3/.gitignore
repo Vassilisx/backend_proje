@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.production
+coverage
+prisma/dev.db
+logs
+deploy/windows/setup-summary.txt

@@ -1,0 +1,99 @@
+Run started: 2026-03-08 10:32:33
+Run ended  : 2026-03-08 10:33:22
+Base URL   : http://91.151.95.213:3000/api
+
+Settings:
+- BaseUrl: http://91.151.95.213:3000/api
+- RunCustomRoleScenario: True
+- RunPhotoScenario: True
+- RunCommentDeleteScenario: True
+- RunCartEndpointExtras: True
+- RunSecondOrderScenario: True
+- RunLogoutScenario: True
+- RunBestEffortCleanup: False
+- InitialCartQuantity: 2
+- UpdatedCartQuantity: 3
+- ProductStockQuantity: 25
+- TestUserPassword: User12345!
+- AdminEmail: admin@localhost
+
+Generated entities:
+- ScenarioSuffix: 20260308103318
+- TestUsername: scenario20260308103318
+- TestEmail: scenario20260308103318@example.com
+- CategoryName: Scenario Category 20260308103318
+- CategorySlug: scenario-category-20260308103318
+- ProductName: Scenario Product 20260308103318
+- ProductSlug: scenario-product-20260308103318
+- CustomRoleName: SUPPORT_AGENT_20260308103318
+- CreatedOrderIds: 0926cbc2-3c91-4163-b49a-1d2542837d39, 95442911-df20-4863-9633-674da4a7ac99
+- AdminUserId: d632912a-6330-414b-9b3d-5a71e72f14b1
+- AdminUsername: admin
+- UserId: bf7b6a71-b668-479d-b2cb-ce7e6f8f149a
+- UserRoleId: 65b3a60d-3a0b-42a1-8a5f-d10926e72513
+- ModeratorRoleId: 39e92d99-1ddf-44a2-9a0a-d29c3348da4e
+- AdminRoleId: 44e789aa-1524-4b5c-83c9-1156ce73c874
+- CustomRoleId: e2c8bb47-fd23-41d4-a767-c460982edffb
+- CategoryId: 80e2ac12-f871-4f44-9ef0-b1bca6b57984
+- ProductId: 856f75bf-1da7-4bcb-80fa-b7070513aa39
+- PhotoIds: 3eb09a18-bbd9-46f6-9231-b2df325b7787, 3c9b7e4f-b49e-4af6-a3bd-e3ffd4474e7a
+- CommentId: 02018b00-af6e-48e3-b719-c80d538ad1cd
+- CartItemId: bab18f25-78c6-43e3-9e7b-11a813c3213f
+- FirstOrderId: 0926cbc2-3c91-4163-b49a-1d2542837d39
+- SecondOrderId: 95442911-df20-4863-9633-674da4a7ac99
+- UpdatedTestEmail: updated-scenario20260308103318@example.com
+
+Step results:
+- [PASS] Admin login
+- [PASS] Admin me
+- [PASS] Register test user
+- [PASS] User me
+- [PASS] User list users (own scope expected)
+- [PASS] User updates own profile
+- [PASS] User refresh token rotation
+- [PASS] Old refresh token is rejected -> Beklenen hata: HTTP 401 - {"message":"Refresh token has been rotated.","error":"Unauthorized","statusCode":401}
+- [PASS] User re-login after refresh rotation check
+- [PASS] List roles
+- [PASS] Create custom role
+- [PASS] Update custom role permissions
+- [PASS] Assign USER and MODERATOR roles to test user
+- [PASS] Admin get updated user
+- [PASS] Create category
+- [PASS] List categories
+- [PASS] Get category by id
+- [PASS] Update category
+- [PASS] Create product
+- [PASS] List products
+- [PASS] Filter and sort products
+- [PASS] Get product by id
+- [PASS] Update product
+- [PASS] Create product photo 1
+- [PASS] Create product photo 2
+- [PASS] Reorder photos and set second as primary
+- [PASS] Create comment as test user
+- [PASS] List comments
+- [PASS] Filter comments by product and rating
+- [PASS] Update comment as owner
+- [PASS] Filter products by rating after comment update
+- [PASS] Delete comment as owner
+- [PASS] Add product to cart
+- [PASS] List cart items
+- [PASS] Update cart item quantity
+- [PASS] Delete single cart item
+- [PASS] Re-add product to cart after single delete
+- [PASS] Clear cart
+- [PASS] Re-add product to cart after clear
+- [PASS] Create order from cart
+- [PASS] List orders as test user
+- [PASS] List orders as admin
+- [PASS] Get first order as user
+- [PASS] Get first order as admin
+- [PASS] User cancels own order
+- [PASS] Add product to cart for second order
+- [PASS] Create second order
+- [PASS] Admin marks second order as PAID
+- [PASS] Admin list users (full scope)
+- [PASS] Admin updates test user email
+- [PASS] User logout current session
+- [PASS] User login again after logout
+- [PASS] User logout-all
